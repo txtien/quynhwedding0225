@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /index_old.html
+Disallow: /data.json
+
+Sitemap: https://wedding.happy.id.vn/sitemap.xml
