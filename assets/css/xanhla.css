@@ -26,6 +26,7 @@
   --script-font: script-font;
   --main-font: main-font;
   --title-font: title-font;
+  --body-font: var(--main-font);
   --space-4: 4px;
   --space-8: 8px;
   --space-12: 12px;
@@ -133,7 +134,7 @@ html {
 }
 .section-title1 {
   font-size: 14px;
-  font-family: Montserrat;
+  font-family: var(--main-font);
 }
 .group-button {
   display: flex;
@@ -859,7 +860,7 @@ body {
   margin: 20px 0;
   color: #fff;
   text-shadow: 2px 2px 8px #353535;
-  font-family: "Montserrat", serif;
+  font-family: var(--main-font);
   font-size: 18px;
 }
 @media only screen and (min-width: 640px) {
